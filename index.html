@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="The Reminder — A Play by steffen huck. The Institute for the Advancement of Dictatorships.">
+<title>The Reminder</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
+<script data-goatcounter="https://steffenhuck.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+<style>
+  :root {
+    --paper: #f7f4ee;
+    --red: #c1121f;
+    --muted: #9a8f86;
+    --rule: #d8cfc4;
+  }
+
+  * { box-sizing: border-box; }
+
+  html, body {
+    margin: 0;
+    padding: 0;
+    background: var(--paper);
+    color: var(--red);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  body {
+    font-family: "EB Garamond", Georgia, "Times New Roman", serif;
+    font-size: 21px;
+    line-height: 1.7;
+  }
+
+  .diagonal {
+    position: fixed;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 0;
+    pointer-events: none;
+  }
+
+  .page {
+    position: relative;
+    z-index: 1;
+    max-width: 640px;
+    margin: 0 auto;
+    padding: 11vh 28px 14vh;
+  }
+
+  /* ---- Front matter ---- */
+
+  .front {
+    text-align: center;
+    margin-bottom: 8vh;
+  }
+
+  h1.title {
+    font-weight: 500;
+    font-size: clamp(1.9rem, 7vw, 2.9rem);
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    margin: 0;
+    line-height: 1.15;
+    color: var(--red);
+    padding-left: 0.18em;
+  }
+
+  .subtitle {
+    margin: 1.1em 0 0;
+    font-style: italic;
+    font-size: 1.45rem;
+    color: var(--muted);
+  }
+
+  .cast {
+    margin: 5vh auto 0;
+    font-size: 1.15rem;
+    letter-spacing: 0.04em;
+    color: var(--muted);
+    line-height: 1.9;
+  }
+
+  .cast .cast-label {
+    display: block;
+    font-style: italic;
+    font-size: 1.05rem;
+    color: var(--muted);
+    margin-bottom: 0.8em;
+  }
+
+  /* ---- Script ---- */
+
+  .stage {
+    margin: 0 0 1.9em;
+    font-style: italic;
+    color: var(--muted);
+    line-height: 1.65;
+  }
+
+  .speech {
+    margin: 0 0 1.4em;
+  }
+
+  .who {
+    display: block;
+    font-weight: 400;
+    font-size: 1.05rem;
+    letter-spacing: 0.06em;
+    color: var(--muted);
+    margin-bottom: 0.12em;
+  }
+
+  .line {
+    display: block;
+    padding-left: 1.4em;
+    color: var(--red);
+  }
+
+  .beat {
+    margin: 0 0 1.4em;
+    font-style: italic;
+    color: var(--muted);
+  }
+
+  /* ---- Footer ---- */
+
+  footer {
+    margin-top: 12vh;
+    padding-top: 4vh;
+    border-top: 1px solid var(--rule);
+    text-align: center;
+  }
+
+  footer a {
+    font-style: italic;
+    letter-spacing: 0.34em;
+    text-transform: lowercase;
+    font-size: 0.95rem;
+    color: var(--muted);
+    text-decoration: none;
+    padding-left: 0.34em;
+  }
+
+  footer a:hover { color: var(--red); }
+
+  @media (max-width: 520px) {
+    body { font-size: 20px; }
+    .page { padding: 8vh 24px 11vh; }
+  }
+</style>
+</head>
+<body>
+  <svg class="diagonal" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true">
+    <line x1="0" y1="0" x2="100" y2="100" stroke="#c1121f" stroke-width="0.35" stroke-opacity="0.55" />
+  </svg>
+  <div class="page">
+
+    <div class="front">
+      <h1 class="title">The Reminder</h1>
+      <p class="subtitle">A Play</p>
+
+      <div class="cast">
+        <span class="cast-label">Cast</span>
+        The First Student &nbsp;·&nbsp; The New Student &nbsp;·&nbsp; The Caretaker
+      </div>
+    </div>
+
+    <div class="script">
+
+      <p class="stage">(The room of the First and the New Student. A little after 10pm. A knock on the door. The Caretaker enters.)</p>
+
+      <div class="speech"><span class="who">The First Student</span><span class="line">Good evening, Ma'am.</span></div>
+      <div class="speech"><span class="who">The Caretaker</span><span class="line">Good evening, you two.</span></div>
+      <div class="speech"><span class="who">The New Student</span><span class="line">Good evening.</span></div>
+      <div class="speech"><span class="who">The Caretaker</span><span class="line">You two had a good time in C&mdash;?</span></div>
+      <div class="speech"><span class="who">The First Student</span><span class="line">We learned a lot.</span></div>
+      <div class="speech"><span class="who">The New Student</span><span class="line">It was a real treat.</span></div>
+      <div class="speech"><span class="who">The Caretaker</span><span class="line">I'm so happy to hear this. What was your most important takeaway?</span></div>
+      <div class="speech"><span class="who">The First Student</span><span class="line">How important it is to be focussed 100% of the time.</span></div>
+      <div class="speech"><span class="who">The New Student</span><span class="line">And that you have to listen to your gut.</span></div>
+      <div class="speech"><span class="who">The Caretaker</span><span class="line">Good, good. Both are important. But tell me, how did it feel to be so close to the action?</span></div>
+      <div class="speech"><span class="who">The New Student</span><span class="line">It felt awesome.</span></div>
+      <div class="speech"><span class="who">The First Student</span><span class="line">It felt right.</span></div>
+      <div class="speech"><span class="who">The Caretaker</span><span class="line">"It felt right." That's a lovely answer.</span></div>
+      <div class="speech"><span class="who">The First Student</span><span class="line">Thank you, Ma'am. It just did.</span></div>
+      <div class="speech"><span class="who">The Caretaker</span><span class="line">So I imagine.</span></div>
+
+      <p class="beat">(A beat.)</p>
+
+      <div class="speech"><span class="who">The Caretaker</span><span class="line">Did he take you to one of the chambers?</span></div>
+      <div class="speech"><span class="who">The New Student</span><span class="line">He did.</span></div>
+      <div class="speech"><span class="who">The Caretaker</span><span class="line">How did this make you feel?</span></div>
+      <div class="speech"><span class="who">The First Student</span><span class="line">It made me feel privileged. And alive.</span></div>
+      <div class="speech"><span class="who">The Caretaker</span><span class="line">Alive. A good word. But not just a word.</span></div>
+      <div class="speech"><span class="who">The New Student</span><span class="line">What do you mean, if I may ask?</span></div>
+      <div class="speech"><span class="who">The Caretaker</span><span class="line">Alive is a state a being can be in.</span></div>
+
+      <p class="beat">(A beat.)</p>
+
+      <div class="speech"><span class="who">The Caretaker</span><span class="line">Or not.</span></div>
+      <div class="speech"><span class="who">The First Student</span><span class="line">True. But what I wanted to say, was&mdash;</span></div>
+      <div class="speech"><span class="who">The Caretaker</span><span class="line">I know what you wanted to say. You felt more than just merely alive and that is a good feeling, is it not?</span></div>
+      <div class="speech"><span class="who">The First Student</span><span class="line">It certainly is.</span></div>
+      <div class="speech"><span class="who">The Caretaker</span><span class="line">So, you felt a little more than merely alive when you watched a prisoner being tortured?</span></div>
+      <div class="speech"><span class="who">The First Student</span><span class="line">Yes.</span></div>
+      <div class="speech"><span class="who">The Caretaker</span><span class="line">I like your honesty. Did you then perhaps feel even more alive when you watched the Most Senior Student die on that boat?</span></div>
+      <div class="speech"><span class="who">The New Student</span><span class="line">It was horrific.</span></div>
+      <div class="speech"><span class="who">The Caretaker</span><span class="line">Was it?</span></div>
+      <div class="speech"><span class="who">The New Student</span><span class="line">Yes, but&mdash;</span></div>
+      <div class="speech"><span class="who">The Caretaker</span><span class="line">But what?</span></div>
+      <div class="speech"><span class="who">The New Student</span><span class="line">There was also a little thrill.</span></div>
+
+      <p class="stage">(The Caretaker looks at the First Student.)</p>
+
+      <div class="speech"><span class="who">The Caretaker</span><span class="line">For you as well?</span></div>
+      <div class="speech"><span class="who">The First Student</span><span class="line">For me, too, Ma'am.</span></div>
+      <div class="speech"><span class="who">The Caretaker</span><span class="line">And were you even more thrilled when you slit the throat of his younger brother?</span></div>
+      <div class="speech"><span class="who">The First Student</span><span class="line">I don't know what you mean.</span></div>
+      <div class="speech"><span class="who">The Caretaker</span><span class="line">Do not fucking lie to me. You are both very talented students. You have what it takes. But you must understand that you cannot lie to me.</span></div>
+
+      <p class="beat">(A beat.)</p>
+
+      <div class="speech"><span class="who">The Caretaker</span><span class="line">I shall forgive you this one. It came from your not yet so finely attuned gut. That is okay. But only once.</span></div>
+
+    </div>
+
+    <footer>
+      <a href="https://steffenhuck.github.io/">steffen huck</a>
+    </footer>
+
+  </div>
+</body>
+</html>
